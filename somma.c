@@ -25,6 +25,11 @@ float _massimo(int elem){
     return big;
 }
 
+int _bobo(){
+    printf("Bobo momo gogo popo\n");
+    return 1;
+} 
+
 int main(){
     float a = _somma(3);
     printf("%f\n", a);
@@ -33,4 +38,5 @@ int main(){
     float c = _massimo(3);
     printf("%f\n", c);
     return 0;
+    char cavallo[] = "VELOCE";
 }
