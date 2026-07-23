@@ -37,6 +37,7 @@ int main(){
     printf("%f\n", b);
     float c = _massimo(3);
     printf("%f\n", c);
-    return 0;
+    //return 0;
     char cavallo[] = "VELOCE";
+    return 0;
 }
