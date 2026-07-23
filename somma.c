@@ -25,10 +25,10 @@ float _massimo(int elem){
     return big;
 }
 
-int _bobo(){
+/*int _bobo(){
     printf("Bobo momo gogo popo\n");
     return 1;
-} 
+} */
 
 int main(){
     float a = _somma(3);
